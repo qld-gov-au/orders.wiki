@@ -5,7 +5,7 @@ Adding notice to pay:
 >  paymentInformationId varchar(50) not null,
 >  notifiedat timestamp,
 >  receiptnumber varchar(20),
->  amount int not null,
->  amountgst int not null,
+>  amount bigint not null,
+>  amountgst bigint not null,
 >  description varchar(512) not null
 >);
