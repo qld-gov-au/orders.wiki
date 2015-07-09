@@ -1,5 +1,3 @@
-Welcome to the orders wiki!
-
 This project is a maven overlay which you apply to your own project for customisation. It supports integration to the Queensland Government payment gateway through either the shopping cart interface or the notice to pay interface.
 
 Local build set up:
@@ -11,7 +9,7 @@ Either deploy the war with application.properties and log4j.properties included 
 The application will run locally through a local build on http://localhost:8091/orders/test
 
 Deployment:
-Create a file in the home directoy of the user running the application: .orders.key with a complex password.
+Create a file in the home directory of the user running the application: .orders.key with a complex password.
 Change the permissions on this file to be readable only by the application user.
 
 Create a production version of application.properties and log4j.properties based on the test copies.
