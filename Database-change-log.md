@@ -8,5 +8,5 @@ Adding notice to pay:
 >  amount bigint not null,
 >  amountgst bigint not null,
 >  description varchar(512) not null,
->  exported varchar(50) not null,
+>  exported varchar(50) not null
 >);
