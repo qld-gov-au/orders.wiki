@@ -7,5 +7,6 @@ Adding notice to pay:
 >  receiptnumber varchar(20),
 >  amount bigint not null,
 >  amountgst bigint not null,
->  description varchar(512) not null
+>  description varchar(512) not null,
+>  exported varchar(50) not null,
 >);
